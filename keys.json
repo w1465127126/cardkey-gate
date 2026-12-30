@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T16:38:20Z",
+  "updated": "2026-12-30T14:14:36Z",
   "note": "created by CardKeyManager",
   "apps": {
     "LEIDA": {
@@ -241,7 +241,7 @@
           "bind_on_first_use": false,
           "machine": "",
           "revoked": false,
-          "last_used": "2026-12-28T16:38:20Z",
+          "last_used": "2026-12-30T14:14:36Z",
           "sig_v2": "1a7222556f90688ebca08c1b845f9db349619c3d1e3ce689424f6a9274647924"
         }
       }
@@ -1064,5 +1064,5 @@
       }
     }
   },
-  "sig": "f157c4b0b3385c0ec0c3f7c926b04aeaa0e7ec8c1e3cad82532619707402db82"
+  "sig": "27b4941b806366a8a7d0b342ef8c4e67c6a8e636d9f7b2051c60e577b3c2fb1d"
 }
